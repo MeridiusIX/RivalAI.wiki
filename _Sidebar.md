@@ -19,7 +19,7 @@
   * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
   * [HorseFighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-HorseFighter)
   * [Horsefly](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Horsefly)
-  * [Hunter]()
+  * [Hunter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Hunter)
   * [Nautical]()
   * [Passive]()
   * [Strike]()
