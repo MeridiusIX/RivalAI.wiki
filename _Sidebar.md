@@ -16,13 +16,13 @@
     * [Trigger](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger)
     * [Trigger Group](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger-Group)
 * Behavior Specific Tags
-  * Fighter
-  * HorseFighter
-  * Horsefly
-  * Hunter
-  * Nautical
-  * Passive
-  * Strike
+  * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
+  * [HorseFighter]()
+  * [Horsefly]()
+  * [Hunter]()
+  * [Nautical]()
+  * [Passive]()
+  * [Strike]()
 * Example Files
 * Troubleshooting & Debug
   * Troubleshooting Tips
