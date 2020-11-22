@@ -50,7 +50,9 @@ All Trigger Profiles require the `Type` tag. This is what determines what sort o
 |`NoTarget`|A trigger that will activate while NPC has no valid target.|
 |`NoWeapon`|A block watcher that executes actions if all weapons on the NPC grid becomes non-fireable|
 |`PlayerFar`|A proximity watcher that executes actions if players are outside a certain range.|
+|`PlayerKnownLocation`|A trigger that will activate if the NPC is inside a Known Player Location belonging to its own faction.|
 |`PlayerNear`|A proximity watcher that executes actions if players come within a certain range.|
+|`Retreat`|A trigger that will activate if the Retreat BehaviorMode is activated on an NPC.|
 |`SensorActive`|A proximity watcher that executes actions if a named Sensor Block is currently Activated.|
 |`SensorIdle`|A proximity watcher that executes actions if a named Sensor Block is currently Idle.|
 |`TargetFar`|A proximity watcher that executes actions if a target is outside a certain range.|
