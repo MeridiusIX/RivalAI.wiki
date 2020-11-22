@@ -26,4 +26,4 @@
 * Example Files
 * Troubleshooting & Debug
   * [Troubleshooting Tips](https://github.com/MeridiusIX/RivalAI/wiki/Troubleshooting-Tips)
-  * Debug Mode & Commands
+  * [Debug Mode & Commands](https://github.com/MeridiusIX/RivalAI/wiki/Debug-Mode)
