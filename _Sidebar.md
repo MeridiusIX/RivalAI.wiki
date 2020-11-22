@@ -13,8 +13,8 @@
     * [Condition](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Condition)
     * [Spawn](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Spawn)
     * [Target](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Target)
-    * [Trigger]()
-    * [Trigger Group]()
+    * [Trigger](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger)
+    * [Trigger Group](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger-Group)
 * Behavior Specific Tags
   * Fighter
   * HorseFighter
