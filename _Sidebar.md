@@ -25,5 +25,5 @@
   * [Strike]()
 * Example Files
 * Troubleshooting & Debug
-  * Troubleshooting Tips
+  * [Troubleshooting Tips](https://github.com/MeridiusIX/RivalAI/wiki/Troubleshooting-Tips)
   * Debug Mode & Commands
