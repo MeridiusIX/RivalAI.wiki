@@ -7,14 +7,14 @@
     * [Despawn](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Despawn)
     * [Weapons](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Weapons)
   * Core Profiles
-    * Action
-    * Autopilot
-    * Chat
-    * Condition
-    * Spawn
-    * Target
-    * Trigger
-    * Trigger Group
+    * [Action](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Action)
+    * [Autopilot]()
+    * [Chat]()
+    * [Condition]()
+    * [Spawn]()
+    * [Target]()
+    * [Trigger]()
+    * [Trigger Group]()
 * Behavior Specific Tags
   * Fighter
   * HorseFighter
