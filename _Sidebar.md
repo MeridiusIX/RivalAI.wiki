@@ -18,7 +18,7 @@
 * Behavior Specific Tags
   * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
   * [HorseFighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-HorseFighter)
-  * [Horsefly]()
+  * [Horsefly](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Horsefly)
   * [Hunter]()
   * [Nautical]()
   * [Passive]()
