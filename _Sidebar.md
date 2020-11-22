@@ -1,5 +1,10 @@
 * [Home](https://github.com/MeridiusIX/RivalAI/wiki)
 * [Getting Started](https://github.com/MeridiusIX/RivalAI/wiki/Getting-Started)
+* Tutorial (Planned)
+  * Setting up a Behavior
+  * Autopilot Configuration
+  * Trigger System
+  * Spawning
 * Core System Tags
   * Core Tags
     * [Behavior](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Behavior)
