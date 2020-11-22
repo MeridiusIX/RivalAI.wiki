@@ -1,10 +1,10 @@
 * Getting Started
 * Core System Tags
   * Core Tags
-    * Behavior
-    * Damage
-    * Despawn
-    * Weapons
+    * [Behavior](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Behavior)
+    * [Damage](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Damage)
+    * [Despawn](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Despawn)
+    * [Weapons](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Weapons)
   * Core Profiles
     * Action
     * Autopilot
