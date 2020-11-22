@@ -10,7 +10,7 @@
     * [Action](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Action)
     * [Autopilot](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Autopilot)
     * [Chat](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Chat)
-    * [Condition]()
+    * [Condition](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Condition)
     * [Spawn]()
     * [Target]()
     * [Trigger]()
