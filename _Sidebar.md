@@ -24,3 +24,5 @@
   * Strike
 * Example Files
 * Troubleshooting & Debug
+  * Troubleshooting Tips
+  * Debug Mode & Commands
