@@ -8,7 +8,7 @@
     * [Weapons](https://github.com/MeridiusIX/RivalAI/wiki/Core-Tags:-Weapons)
   * Core Profiles
     * [Action](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Action)
-    * [Autopilot]()
+    * [Autopilot](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Autopilot)
     * [Chat]()
     * [Condition]()
     * [Spawn]()
