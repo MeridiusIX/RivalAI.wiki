@@ -12,7 +12,7 @@
     * [Chat](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Chat)
     * [Condition](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Condition)
     * [Spawn](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Spawn)
-    * [Target]()
+    * [Target](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Target)
     * [Trigger]()
     * [Trigger Group]()
 * Behavior Specific Tags
