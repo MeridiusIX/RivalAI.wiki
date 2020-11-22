@@ -27,3 +27,5 @@
 * Troubleshooting & Debug
   * [Troubleshooting Tips](https://github.com/MeridiusIX/RivalAI/wiki/Troubleshooting-Tips)
   * [Debug Mode & Commands](https://github.com/MeridiusIX/RivalAI/wiki/Debug-Mode)
+
+* [Modular Encounters Spawner Wiki](https://github.com/MeridiusIX/ModularEncountersSpawner/wiki)
