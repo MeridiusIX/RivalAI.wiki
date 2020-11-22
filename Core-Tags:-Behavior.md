@@ -96,3 +96,11 @@ Below are the tags you are able to use in your Behavior Profiles:
 |Description:|This tag specifies TriggerGroup Profiles that you want your behavior to use.|
 |Allowed Values:|Any TriggerGroup Profile SubtypeId|
 |Multiple Tag Allowed:|Yes|
+
+<!--RemoteControlCode-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|RemoteControlCode|
+|:----|:----|
+|Tag Format:|`[RemoteControlCode:Value]`|
+|Description:|This tag specifies a code that is attached to the Remote Control and then registered with the Modular Encounters Spawner. This allows you to setup other SpawnGroups to spawn inside/outside a certain distance of this Remote Control while it is active.|
+|Allowed Values:|Any String Value|
+|Multiple Tag Allowed:|No|
