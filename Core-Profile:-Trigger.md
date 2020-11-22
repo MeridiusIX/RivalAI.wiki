@@ -42,6 +42,8 @@ All Trigger Profiles require the `Type` tag. This is what determines what sort o
 |`CommandReceived`|A command listener that executes actions if another NPC Behavior broadcasts a correct Command Code|
 |`Compromised`|A trigger that is activated when the Remote Control block stops working.|
 |`Damage`|A damage watcher that executes actions when damage to the NPC is detected.|
+|`Despawn`|A trigger that is activated when the NPC is despawned by RivalAI.|
+|`DespawnMES`|A trigger that is activated when the NPC is despawned by the Modular Encounters Spawner.|
 |`HasTarget`|A trigger that will activate while NPC has a valid target.|
 |`LostTarget`|A trigger that activates when the NPC has lost a target.|
 |`Manual`|A trigger that activates when specifically called from another Action Profile.|
@@ -49,6 +51,8 @@ All Trigger Profiles require the `Type` tag. This is what determines what sort o
 |`NoWeapon`|A block watcher that executes actions if all weapons on the NPC grid becomes non-fireable|
 |`PlayerFar`|A proximity watcher that executes actions if players are outside a certain range.|
 |`PlayerNear`|A proximity watcher that executes actions if players come within a certain range.|
+|`SensorActive`|A proximity watcher that executes actions if a named Sensor Block is currently Activated.|
+|`SensorIdle`|A proximity watcher that executes actions if a named Sensor Block is currently Idle.|
 |`TargetFar`|A proximity watcher that executes actions if a target is outside a certain range.|
 |`TargetInSafezone`|A target watcher that executes actions if a target moves into a SafeZone|
 |`TargetNear`|A proximity watcher that executes actions if a target come within a certain range.|
@@ -239,4 +243,21 @@ Below are the tags you are able to use in your Trigger Profiles. Please note tha
 |Compatible Types:|`CommandReceived`|
 |Multiple Tag Allowed:|No|
 
+<!--SensorName-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|SensorName|
+|:----|:----|
+|Tag Format:|`[SensorName:Value]`|
+|Description:|Specifies the name of a Sensor Block that is used for triggers that activate using sensors.|
+|Allowed Values:|Any string text excluding `:`, `[`, `]`|
+|Compatible Types:|`SensorActive`<br />`SensorIdle`|
+|Multiple Tag Allowed:|No|
+
+<!--DespawnTypeFromSpawner-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|DespawnTypeFromSpawner|
+|:----|:----|
+|Tag Format:|`[DespawnTypeFromSpawner:Value]`|
+|Description:|Specifies the type of Despawn Request from the Modular Encounters Spawner required to activate the trigger.|
+|Allowed Values:|`Any`<br />`PathEnd`<br />`CleanUp`|
+|Compatible Types:|`DespawnMES`|
+|Multiple Tag Allowed:|No|
 <!--  -->
