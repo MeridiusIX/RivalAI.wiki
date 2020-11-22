@@ -17,7 +17,7 @@
     * [Trigger Group](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger-Group)
 * Behavior Specific Tags
   * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
-  * [HorseFighter]()
+  * [HorseFighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-HorseFighter)
   * [Horsefly]()
   * [Hunter]()
   * [Nautical]()
