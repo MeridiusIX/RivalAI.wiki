@@ -27,7 +27,7 @@
   * [Hunter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Hunter)
   * [Nautical](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Nautical)
   * [Passive](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Passive)
-  * [Strike]()
+  * [Strike](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Strike)
 * Example Files
 * Troubleshooting & Debug
   * [Troubleshooting Tips](https://github.com/MeridiusIX/RivalAI/wiki/Troubleshooting-Tips)
