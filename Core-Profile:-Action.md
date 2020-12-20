@@ -180,6 +180,22 @@ This section contains actions that relate to changes that can be made to the beh
 |Allowed Values:|`true`<br>`false`|
 |Multiple Tag Allowed:|No|
 
+<!--ChangeAutopilotProfile-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ChangeAutopilotProfile|
+|:----|:----|
+|Tag Format:|`[ChangeAutopilotProfile:Value]`|
+|Description:|This tag specifies if the Autopilot Profile should be switched to another mode, using another attached Autopilot Profile. |
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--AutopilotProfile-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|AutopilotProfile|
+|:----|:----|
+|Tag Format:|`[AutopilotProfile:Value]`|
+|Description:|This tag specifies the Autopilot Profile Mode that should be switched to. |
+|Allowed Values:|`Primary`<br>`Secondary`<br>`Tertiary`|
+|Multiple Tag Allowed:|No|
+
 ***
 
 # <a>Blocks</a>
