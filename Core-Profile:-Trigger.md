@@ -182,6 +182,15 @@ Below are the tags you are able to use in your Trigger Profiles. Please note tha
 |Compatible Types:|`Damage`|
 |Multiple Tag Allowed:|Yes|
 
+<!--ExcludedDamageTypes-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ExcludedDamageTypes|
+|:----|:----|
+|Tag Format:|`[ExcludedDamageTypes:Value]`|
+|Description:|This tag specifies the types of Damage that should be excluded from being able to activate the trigger if you use the `Any` value in your `DamageTypes` tag.|
+|Allowed Values:|`Unknown`, `Explosion`, `Rocket`, `Bullet`, <br />`Mine`, `Environment`, `Drill`, `Radioactivity`, `Deformation`, <br />`Suicide`, `Fall`, `Weapon`, `Fire`, `Squeez`, <br />`Grind`, `Weld`, `Asphyxia`, `LowPressure`, `Bolt`, <br />`Destruction`, `Debug`, `Wolf`, `Spider`, `Temperature`|
+|Compatible Types:|`Damage`|
+|Multiple Tag Allowed:|Yes|
+
 <!--MinPlayerReputation  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MinPlayerReputation|
 |:----|:----|
