@@ -15,6 +15,7 @@
     * [Action](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Action)
     * [Autopilot](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Autopilot)
     * [Chat](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Chat)
+    * [Command](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Command)
     * [Condition](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Condition)
     * [Spawn](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Spawn)
     * [Target](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Target)
