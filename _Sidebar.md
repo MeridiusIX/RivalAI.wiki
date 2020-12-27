@@ -21,6 +21,7 @@
     * [Target](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Target)
     * [Trigger](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger)
     * [Trigger Group](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger-Group)
+    * [Waypoint](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Waypoint)
 * Behavior Specific Tags
   * [CargoShip](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-CargoShip)
   * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
