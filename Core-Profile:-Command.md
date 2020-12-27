@@ -39,3 +39,29 @@ Below are the tags you are able to use in your Command Profiles.
 |Description:|This tag specifies the code that is broadcasted with the command. Other NPCs must have Trigger Profiles matching this code to be able to receive and process it.|
 |Allowed Values:|Any String Value|
 |Multiple Tag Allowed:|No|
+
+<!--SingleRecipient-->
+
+
+<!--IgnoreAntennaRequirement-->
+
+
+<!--Radius-->
+
+
+<!--SendTargetEntityId-->
+
+
+<!--SendDamagerEntityId-->
+
+
+<!--SendWaypoint-->
+
+
+<!--Waypoint-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Waypoint|
+|:----|:----|
+|Tag Format:|`[Waypoint:Value]`|
+|Description:|This tag specifies the SubtypeId of a Waypoint Profile that you want to generate and include with your command when using `SendWaypoint`.|
+|Allowed Values:|Any Waypoint Profile SubtypeId|
+|Multiple Tag Allowed:|No|
