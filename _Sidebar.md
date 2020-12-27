@@ -21,6 +21,7 @@
     * [Trigger](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger)
     * [Trigger Group](https://github.com/MeridiusIX/RivalAI/wiki/Core-Profile:-Trigger-Group)
 * Behavior Specific Tags
+  * [CargoShip](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-CargoShip)
   * [Fighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Fighter)
   * [HorseFighter](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-HorseFighter)
   * [Horsefly](https://github.com/MeridiusIX/RivalAI/wiki/Behavior:-Horsefly)
