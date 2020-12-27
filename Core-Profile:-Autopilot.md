@@ -293,6 +293,21 @@ This section contains tags that control how behaviors react to planetary terrain
 |Allowed Values:|Any Number Greater Than `0`|
 |Multiple Tag Allowed:|No|
 
+<!--MinAngleForLeveledDescent-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MinAngleForLeveledDescent|
+|:----|:----|
+|Tag Format:|`[MinAngleForLeveledDescent:Value]`|
+|Description:|This tag specifies the minimum angle using the direction from the NPC to the waypoint and the direction from the NPC to UP before the NPC will begin to descend to the waypoint's altitude. This only works with `FlyLevelWithGravity` enabled. Default value is `0`|
+|Allowed Values:|`0` - `180`|
+|Multiple Tag Allowed:|No|
+
+<!--MaxAngleForLeveledAscent-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MaxAngleForLeveledAscent|
+|:----|:----|
+|Tag Format:|`[MaxAngleForLeveledAscent:Value]`|
+|Description:|This tag specifies the maximum angle using the direction from the NPC to the waypoint and the direction from the NPC to UP that the NPC is allowed to ascend to the waypoint's altitude. This only works with `FlyLevelWithGravity` enabled. Default value is `180`|
+|Allowed Values:|`0` - `180`|
+|Multiple Tag Allowed:|No|
 
 # Rotation
 
@@ -482,20 +497,4 @@ This section contains tags that control thrust properties.
 |Tag Format:|`[MaxVelocityAngleForSpeedControl:Value]`|
 |Description:|This tag specifies the maximum angle from the ship current velocity direction before it will attempt to use speed control.|
 |Allowed Values:|Any Number Greater Than `0`|
-|Multiple Tag Allowed:|No|
-
-<!--MinAngleForLeveledDescent-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MinAngleForLeveledDescent|
-|:----|:----|
-|Tag Format:|`[MinAngleForLeveledDescent:Value]`|
-|Description:|This tag specifies the minimum angle using the direction from the NPC to the waypoint and the direction from the NPC to UP before the NPC will begin to descend to the waypoint's altitude. Default value is `0`|
-|Allowed Values:|`0` - `180`|
-|Multiple Tag Allowed:|No|
-
-<!--MaxAngleForLeveledAscent-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MaxAngleForLeveledAscent|
-|:----|:----|
-|Tag Format:|`[MaxAngleForLeveledAscent:Value]`|
-|Description:|This tag specifies the maximum angle using the direction from the NPC to the waypoint and the direction from the NPC to UP that the NPC is allowed to ascend to the waypoint's altitude. Default value is `180`|
-|Allowed Values:|`0` - `180`|
 |Multiple Tag Allowed:|No|
