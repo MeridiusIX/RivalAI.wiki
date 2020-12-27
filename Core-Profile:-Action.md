@@ -108,6 +108,14 @@ This section contains actions that relate to changes that can be made to the beh
 |Allowed Values:|`true`<br>`false`|
 |Multiple Tag Allowed:|No|
 
+<!--RecalculateDespawnCoords-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|RecalculateDespawnCoords|
+|:----|:----|
+|Tag Format:|`[RecalculateDespawnCoords:Value]`|
+|Description:|This tag specifies if the NPC should recalculate its Despawn Coordinates if it is using coordinates retrieved from MES or generated within RivalAI. The newly generated coordinates will be created from data in the Active Autopilot Profile of the behavior.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
 <!--ForceDespawn  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ForceDespawn|
 |:----|:----|
@@ -407,6 +415,30 @@ This section contains actions for NPC to NPC communication.
 |Description:|This tag specifies which Chat Profile should be activated if `UseChatBroadcast` is `true`.|
 |Allowed Values:|Any Chat Profile SubtypeId|
 |Multiple Tag Allowed:|Yes|
+
+<!--BroadcastCommandProfiles-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BroadcastCommandProfiles|
+|:----|:----|
+|Tag Format:|`[BroadcastCommandProfiles:Value]`|
+|Description:|This tag specifies if the Behavior should broadcast one or more Command Profile to other nearby NPCs.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--CommandProfileIds-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|CommandProfileIds|
+|:----|:----|
+|Tag Format:|`[CommandProfileIds:Value]`|
+|Description:|This tag specifies the SubtypeId of a Command Profile that you want to use in your broadcast to other nearby NPCs.|
+|Allowed Values:|Any Command Profile SubtypeId|
+|Multiple Tag Allowed:|Yes|
+
+<!--AddWaypointFromCommand-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|AddWaypointFromCommand|
+|:----|:----|
+|Tag Format:|`[AddWaypointFromCommand:Value]`|
+|Description:|This tag specifies if the Behavior should add a waypoint received by a command to its list of waypoints. This is mostly for use by the `CargoShip` behavior, but others may use it in the future.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
 
 <!--SwitchToReceivedTarget  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|SwitchToReceivedTarget|
