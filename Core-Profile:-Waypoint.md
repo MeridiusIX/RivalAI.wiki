@@ -109,4 +109,5 @@ Below are the tags you are able to use in your Waypoint Profiles.
 |:----|:----|
 |Tag Format:|`[InheritRelativeAltitude:Value]`|
 |Description:|This tag specifies if the waypoint should inherit the altitude of the reference coordinates when using a `Random` type waypoint.|
+|Allowed Values:|`true`<br>`false`|
 |Multiple Tag Allowed:|No|
