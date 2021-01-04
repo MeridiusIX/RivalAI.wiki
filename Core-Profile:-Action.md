@@ -703,7 +703,7 @@ This section contains actions that affect the entire grid.
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|SubGridsDestructible|
 |:----|:----|
 |Tag Format:|`[SubGridsDestructible:Value]`|
-|Description:|This tag specifies if sub-grids destructible state should also be changed if `GridEditable` tag is used.|
+|Description:|This tag specifies if sub-grids destructible state should also be changed if `GridDestructible` tag is used.|
 |Allowed Values:|`Yes`<br>`No`|
 |Multiple Tag Allowed:|No|
 
