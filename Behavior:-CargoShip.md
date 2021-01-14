@@ -13,6 +13,6 @@ The CargoShip behavior type also has some custom Trigger Types as well. Below th
 |`BehaviorTriggerA`|This trigger is activated when the CargoShip arrives at a non-despawn waypoint.|
 |`BehaviorTriggerB`|This trigger is activated when the CargoShip leaves a waypoint.|
 |`BehaviorTriggerC`|This trigger is activated when the CargoShip switches from a despawn waypoint to a non-despawn waypoint.|
-|`BehaviorTriggerF`|This trigger is activated when the CargoShip switches from a non-despawn waypoint to a despawn waypoint.|
+|`BehaviorTriggerD`|This trigger is activated when the CargoShip switches from a non-despawn waypoint to a despawn waypoint.|
 
 ***
