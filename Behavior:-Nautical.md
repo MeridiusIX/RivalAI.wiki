@@ -12,6 +12,15 @@
 
 ***
 
+The Nautical behavior type also has some custom Trigger Types as well. Below they are described:
+
+|Type:|Description:|
+|:----|:----|
+|`BehaviorTriggerA`|This trigger is activated when the Nautical is within Strafe / Rotate to Target distance (ie Engage).|
+|`BehaviorTriggerB`|This trigger is activated when the Nautical is outside Strafe / Rotate to Target distance (ie Approach).|
+
+***
+
 **Behavior Tags:**
 
 See the AutoPilot Profile guide for compatible tags with this behavior.
