@@ -60,6 +60,7 @@ All Trigger Profiles require the `Type` tag. This is what determines what sort o
 |`TargetNear`|A proximity watcher that executes actions if a target come within a certain range.|
 |`Timer`|A basic timer trigger that executes actions after a time limit has passed.|
 |`TurretTarget`|A turret target watcher that executes actions when a turret acquires a target.|
+|`Weather`|A trigger that will execute if the NPC is within one or more specified Weather Systems.|
 
 ***
 
@@ -272,3 +273,12 @@ Below are the tags you are able to use in your Trigger Profiles. Please note tha
 |Compatible Types:|`DespawnMES`|
 |Multiple Tag Allowed:|No|
 <!--  -->
+
+<!--WeatherTypes-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|WeatherTypes|
+|:----|:----|
+|Tag Format:|`[WeatherTypes:Value]`|
+|Description:|This tag specifies the types of Weather that are allowed to activate a Trigger using the `Weather` type.|
+|Allowed Values:|Any Weather SubtypeId|
+|Compatible Types:|`Weather`|
+|Multiple Tag Allowed:|Yes|
