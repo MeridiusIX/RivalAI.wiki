@@ -40,6 +40,7 @@ Below are the tags you are able to use in your Action Profiles. They are divided
 **[Effects](#Effects)**  
 **[General](#General)**  
 **[Grid](#Grid)**  
+**[Inventory](#Inventory)**  
 **[Reputation](#Reputation)**  
 **[Spawning](#Spawning)**  
 **[Targeting](#Targeting)**  
@@ -394,6 +395,30 @@ This section contains actions that affect the state of blocks on the NPC grid.
 |Allowed Values:|Any Block Name|
 |Multiple Tag Allowed:|Yes|
 
+<!--ToggleBlocksOfType-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ToggleBlocksOfType|
+|:----|:----|
+|Tag Format:|`[ToggleBlocksOfType:Value]`|
+|Description:|This tag specifies if blocks of a matching type should be set to on, off, or toggled from existing state.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--BlockTypesToToggle-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BlockTypesToToggle|
+|:----|:----|
+|Tag Format:|`[BlockTypesToToggle:Value]`|
+|Description:|This tag specifies the types of block that will be toggled. This tag needs to be paired with a `BlockTypeToggles` tag.|
+|Allowed Values:|Any Block DefinitionID<br>Eg: `MyObjectBuilder_Parachute/LgParachute`|
+|Multiple Tag Allowed:|Yes|
+
+<!--BlockTypeToggles-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BlockTypesToToggle|
+|:----|:----|
+|Tag Format:|`[BlockTypesToToggle:Value]`|
+|Description:|This tag specifies the toggle action that will be applied to a block type. This tag needs to be paired with a `BlockTypesToToggle` tag.|
+|Allowed Values:|`Off`<br>`On`<br>`Toggle`|
+|Multiple Tag Allowed:|Yes|
+
 ***
 
 # Communication
@@ -705,6 +730,32 @@ This section contains actions that affect the entire grid.
 |Tag Format:|`[SubGridsDestructible:Value]`|
 |Description:|This tag specifies if sub-grids destructible state should also be changed if `GridDestructible` tag is used.|
 |Allowed Values:|`Yes`<br>`No`|
+|Multiple Tag Allowed:|No|
+
+# Inventory
+
+<!--AddDatapadsToSeats-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|AddDatapadsToSeats|
+|:----|:----|
+|Tag Format:|`[AddDatapadsToSeats:Value]`|
+|Description:|This tag specifies if one or more Datapads should be added to seats randomly on the grid.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--DatapadNamesToAdd-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|DatapadNamesToAdd|
+|:----|:----|
+|Tag Format:|`[DatapadNamesToAdd:Value]`|
+|Description:|Specifies one or more RivalAI Datapad Profiles to use when randomly adding Datapads to seats.|
+|Allowed Values:|Any RivalAI Datapad Profile|
+|Multiple Tag Allowed:|Yes|
+
+<!--DatapadCountToAdd-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|DatapadCountToAdd|
+|:----|:----|
+|Tag Format:|`[DatapadCountToAdd:Value]`|
+|Description:|Specifies the number of random Datapads that get added to seats on the grid.|
+|Allowed Values:|Any Number Greater Than `0`|
 |Multiple Tag Allowed:|No|
 
 # Reputation
