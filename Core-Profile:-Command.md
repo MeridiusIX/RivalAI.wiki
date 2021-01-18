@@ -64,6 +64,14 @@ Below are the tags you are able to use in your Command Profiles.
 |Allowed Values:|Any Number Greater Than `0`|
 |Multiple Tag Allowed:|No|
 
+<!--MaxRadius-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MaxRadius|
+|:----|:----|
+|Tag Format:|`[MaxRadius:Value]`|
+|Description:|This tag specifies the Maximum Radius from the sender that other encounters will receive the command, even if they are within antenna range of the sender.|
+|Allowed Values:|Any Number Greater Than `0`|
+|Multiple Tag Allowed:|No|
+
 <!--SendTargetEntityId-->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|SendTargetEntityId|
 |:----|:----|
