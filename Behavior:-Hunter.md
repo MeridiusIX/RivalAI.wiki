@@ -9,6 +9,19 @@ If another target is later acquired, the process above is repeated.
 
 ***
 
+**Core System Tag Defaults:**
+
+|System:|Tag:|Value:|
+|:----|:----|:----|
+|AutoPilot|Default Profiles|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Hunter.sbc)|
+|Despawn|UseNoTargetTimer|`true`|
+|Target Profile|TargetType|`Player`|
+|Target Profile|TargetRelation |`Enemy`|
+|Target Profile|TargetOwner|`Player`|
+|Weapons|UseStaticGuns|`true`|
+
+***
+
 The Hunter behavior type also has some custom Trigger Types as well. Below they are described:
 
 |Type:|Description:|
