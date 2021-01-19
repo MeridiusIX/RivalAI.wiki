@@ -18,22 +18,6 @@ After the timer triggers the switch to turn off again, the behavior will resume 
 
 Below are the custom tags you can use for the Horsefly Behavior:
 
-<!--HorseFighterWaypointWaitTimeTrigger-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterWaypointWaitTimeTrigger|
-|:----|:----|
-|Tag Format:|`[HorseFighterWaypointWaitTimeTrigger:Value]`|
-|Description:|This tag specifies the amount of time the NPC will wait after arriving at a random waypoint before moving to the next.|
-|Allowed Values:|Any integer `0` or greater<br />|
-|Multiple Tag Allowed:|No|
-
-<!--HorseFighterWaypointAbandonTimeTrigger-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterWaypointAbandonTimeTrigger|
-|:----|:----|
-|Tag Format:|`[HorseFighterWaypointAbandonTimeTrigger:Value]`|
-|Description:|This tag specifies the amount of time before the NPC will recalculate a random waypoint if they have not reached the current random waypoint (eg target obstructed, etc).|
-|Allowed Values:|Any integer `0` or greater<br />|
-|Multiple Tag Allowed:|No|
-
 <!--HorseFighterTimeApproaching-->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterTimeApproaching|
 |:----|:----|
@@ -48,32 +32,4 @@ Below are the custom tags you can use for the Horsefly Behavior:
 |Tag Format:|`[HorseFighterTimeEngaging:Value]`|
 |Description:|This tag specifies the amount of time before the NPC will spend in Fighter mode before switching to Horsefly mode.|
 |Allowed Values:|Any integer `0` or greater<br />|
-|Multiple Tag Allowed:|No|
-
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterEngageDistanceSpace|
-|:----|:----|
-|Tag Format:|`[HorseFighterEngageDistanceSpace:Value]`|
-|Description:|This tag specifies the distance (while in space) from a target the NPC must be within before it will switch to its "rotate and strafe" mode.|
-|Allowed Values:|Any number greater than `0`|
-|Multiple Tag Allowed:|No|
-
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterEngageDistancePlanet|
-|:----|:----|
-|Tag Format:|`[HorseFighterEngageDistancePlanet:Value]`|
-|Description:|This tag specifies the distance (while in natural gravity) from a target the NPC must be within before it will switch to its "rotate and strafe" mode.|
-|Allowed Values:|Any number greater than `0`|
-|Multiple Tag Allowed:|No|
-
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterDisengageDistanceSpace|
-|:----|:----|
-|Tag Format:|`[HorseFighterDisengageDistanceSpace:Value]`|
-|Description:|This tag specifies the distance (while in space) from a target the NPC must be from before it will switch back to regular AutoPilot to pursue the target.|
-|Allowed Values:|Any number greater than `0`|
-|Multiple Tag Allowed:|No|
-
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseFighterDisengageDistancePlanet|
-|:----|:----|
-|Tag Format:|`[HorseFighterDisengageDistancePlanet:Value]`|
-|Description:|This tag specifies the distance (while in natural gravity) from a target the NPC must be from before it will switch back to regular AutoPilot to pursue the target.|
-|Allowed Values:|Any number greater than `0`|
 |Multiple Tag Allowed:|No|
