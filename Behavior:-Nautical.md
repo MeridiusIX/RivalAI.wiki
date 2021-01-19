@@ -2,13 +2,11 @@
 
 ***
 
-**Default Profiles:**
+**Core System Tag Defaults:**
 
-|System:|SubtypeId:|
-|:----|:----|
-|[AutoPilot](https://github.com/MeridiusIX/RivalAI/blob/4dc6229d3ad53176305479496a8945c258481e85/Data/GenericProfiles/GenericAutopilot.sbc)|RAI-Generic-Autopilot-Nautical|
-|[Behavior](https://github.com/MeridiusIX/RivalAI/blob/4dc6229d3ad53176305479496a8945c258481e85/Data/GenericProfiles/GenericBehavior.sbc)|RAI-Generic-Behavior-Nautical|
-|[Targeting](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/GenericTargeting.sbc#L56)|RivalAI-GenericTargetProfile-EnemyGrid|
+|System:|Tag:|Value:|
+|:----|:----|:----|
+|AutoPilot|Default Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Nautical.sbc)|
 
 ***
 
