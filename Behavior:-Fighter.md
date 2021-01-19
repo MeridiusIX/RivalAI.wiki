@@ -6,7 +6,7 @@
 
 |System:|Tag:|Value:|
 |:----|:----|:----|
-|AutoPilot|Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Fighter.sbc)|
+|AutoPilot|Default Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Fighter.sbc)|
 |Despawn|UseNoTargetTimer|`true`|
 |Target Profile|TargetType|`Player`|
 |Target Profile|TargetRelation |`Enemy`|
