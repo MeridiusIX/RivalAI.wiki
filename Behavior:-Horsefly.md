@@ -6,33 +6,6 @@
 
 |System:|Tag:|Value:|
 |:----|:----|:----|
-|AutoPilot|OffsetSpaceMinDistFromTarget|`150`|
-|AutoPilot|OffsetSpaceMaxDistFromTarget|`300`|
-|AutoPilot|OffsetPlanetMinDistFromTarget|`150`|
-|AutoPilot|OffsetPlanetMaxDistFromTarget|`300`|
-|AutoPilot|OffsetPlanetMinTargetAltitude|`-200`|
-|AutoPilot|OffsetPlanetMaxTargetAltitude|`200`|
-|Despawn|UseNoTargetTimer|`true`|
-|Target Profile|TargetType|`Player`|
-|Target Profile|TargetRelation |`Enemy`|
-|Target Profile|TargetOwner|`Player`|
+|AutoPilot|Default Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Horsefly.sbc)|
 
 ***
-
-Below are the custom tags you can use for the Horsefly Behavior:
-
-<!--HorseflyWaypointWaitTimeTrigger-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseflyWaypointWaitTimeTrigger|
-|:----|:----|
-|Tag Format:|`[HorseflyWaypointWaitTimeTrigger:Value]`|
-|Description:|This tag specifies the amount of time the NPC will wait after arriving at a random waypoint before moving to the next.|
-|Allowed Values:|Any integer `0` or greater<br />|
-|Multiple Tag Allowed:|No|
-
-<!--HorseflyWaypointAbandonTimeTrigger-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HorseflyWaypointAbandonTimeTrigger|
-|:----|:----|
-|Tag Format:|`[HorseflyWaypointAbandonTimeTrigger:Value]`|
-|Description:|This tag specifies the amount of time before the NPC will recalculate a random waypoint if they have not reached the current random waypoint (eg target obstructed, etc).|
-|Allowed Values:|Any integer `0` or greater<br />|
-|Multiple Tag Allowed:|No|
