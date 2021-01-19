@@ -12,16 +12,7 @@ After the timer triggers the switch to turn off again, the behavior will resume 
 
 |System:|Tag:|Value:|
 |:----|:----|:----|
-|AutoPilot|OffsetSpaceMinDistFromTarget|`150`|
-|AutoPilot|OffsetSpaceMaxDistFromTarget|`300`|
-|AutoPilot|OffsetPlanetMinDistFromTarget|`150`|
-|AutoPilot|OffsetPlanetMaxDistFromTarget|`300`|
-|AutoPilot|OffsetPlanetMinTargetAltitude|`-200`|
-|AutoPilot|OffsetPlanetMaxTargetAltitude|`200`|
-|AutoPilot|AllowStrafing|`true`|
-|Despawn|UseNoTargetTimer|`true`|
-|Target Profile|Default Profile|`Enemy Players`|
-|Weapons|UseStaticGuns|`true`|
+|AutoPilot|Default Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/HorseFighter.sbc)|
 
 ***
 
