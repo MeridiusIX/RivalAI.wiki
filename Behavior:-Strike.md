@@ -6,17 +6,7 @@
 
 |System:|Tag:|Value:|
 |:----|:----|:----|
-|AutoPilot|OffsetSpaceMinDistFromTarget|`900`|
-|AutoPilot|OffsetSpaceMaxDistFromTarget|`1000`|
-|AutoPilot|OffsetPlanetMinDistFromTarget|`100`|
-|AutoPilot|OffsetPlanetMaxDistFromTarget|`150`|
-|AutoPilot|OffsetPlanetMinTargetAltitude|`900`|
-|AutoPilot|OffsetPlanetMaxTargetAltitude|`1100`|
-|Despawn|UseNoTargetTimer|`true`|
-|Target Profile|TargetType|`Player`|
-|Target Profile|TargetRelation |`Enemy`|
-|Target Profile|TargetOwner|`Player`|
-|Weapons|UseStaticGuns|`true`|
+|AutoPilot|Default Primary Profile|[Click Here](https://github.com/MeridiusIX/RivalAI/blob/master/Data/GenericProfiles/Autopilot/Strike.sbc)|
 
 ***
 
