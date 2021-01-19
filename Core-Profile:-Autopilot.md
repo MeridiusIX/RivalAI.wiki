@@ -63,7 +63,7 @@ This section contains tags that only work with specific behaviors.
 |:----|:----|
 |Tag Format:|`[EngageDistanceSpace:Value]`|
 |Description:|This tag specifies the max distance from a target waypoint (while in space) before an NPC will switch to its `EngageTarget` mode (which usually involves rotating to target and strafe).|
-|Allowed Values:|`true`<br>`false`|
+|Allowed Values:|Any Number Greater Than `0`<br>Value Must be `Equal or Lower` than `DisengageDistanceSpace`|
 |Behaviors:|`Fighter`<br>`HorseFighter`<br>`Hunter`<br>`Nautical`|
 |Multiple Tag Allowed:|No|
 
@@ -72,16 +72,16 @@ This section contains tags that only work with specific behaviors.
 |:----|:----|
 |Tag Format:|`[DisengageDistanceSpace:Value]`|
 |Description:|This tag specifies the minimum distance from a target waypoint (while in space) that an NPC will remain in `EngageTarget` mode (which usually involves rotating to target and strafe), otherwise will be switched back to a mode where it approach the target instead.|
-|Allowed Values:|`true`<br>`false`|
+|Allowed Values:|Any Number Greater Than `0`<br>Value Must be `Equal or Higher` than `EngageDistanceSpace`|
 |Behaviors:|`Fighter`<br>`HorseFighter`<br>`Hunter`<br>`Nautical`|
 |Multiple Tag Allowed:|No|
 
-<!--EngageDistanceSpace-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|EngageDistanceSpace|
+<!--EngageDistancePlanet-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|EngageDistancePlanet|
 |:----|:----|
 |Tag Format:|`[EngageDistancePlanet:Value]`|
 |Description:|This tag specifies the max distance from a target waypoint (while in gravity) before an NPC will switch to its `EngageTarget` mode (which usually involves rotating to target and strafe).|
-|Allowed Values:|`true`<br>`false`|
+|Allowed Values:|Any Number Greater Than `0`<br>Value Must be `Equal or Lower` than `DisengageDistanceSpace`|
 |Behaviors:|`Fighter`<br>`HorseFighter`<br>`Hunter`<br>`Nautical`|
 |Multiple Tag Allowed:|No|
 
@@ -90,10 +90,27 @@ This section contains tags that only work with specific behaviors.
 |:----|:----|
 |Tag Format:|`[DisengageDistancePlanet:Value]`|
 |Description:|This tag specifies the minimum distance from a target waypoint (while in gravity) that an NPC will remain in `EngageTarget` mode (which usually involves rotating to target and strafe), otherwise will be switched back to a mode where it approach the target instead.|
-|Allowed Values:|`true`<br>`false`|
+|Allowed Values:|Any Number Greater Than `0`<br>Value Must be `Equal or Higher` than `EngageDistancePlanet`|
 |Behaviors:|`Fighter`<br>`HorseFighter`<br>`Hunter`<br>`Nautical`|
 |Multiple Tag Allowed:|No|
 
+<!--WaypointWaitTimeTrigger-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|WaypointWaitTimeTrigger|
+|:----|:----|
+|Tag Format:|`[WaypointWaitTimeTrigger:Value]`|
+|Description:|This tag specifies the time that an NPC will wait at a waypoint after reaching it.|
+|Allowed Values:|Any Number Greater Than `0`|
+|Behaviors:|`CargoShip`<br>`HorseFighter`<br>`Horsefly`|
+|Multiple Tag Allowed:|No|
+
+<!--WaypointAbandonTimeTrigger-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|WaypointAbandonTimeTrigger|
+|:----|:----|
+|Tag Format:|`[WaypointAbandonTimeTrigger:Value]`|
+|Description:|This tag specifies the time until an NPC will recalculate their current waypoint if they have not reached it yet.|
+|Allowed Values:|Any Number Greater Than `0`|
+|Behaviors:|`HorseFighter`<br>`Horsefly`|
+|Multiple Tag Allowed:|No|
 
 # Collision
 
