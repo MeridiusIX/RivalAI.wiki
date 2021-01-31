@@ -58,7 +58,7 @@ All Trigger Profiles require the `Type` tag. This is what determines what sort o
 |`TargetFar`|A proximity watcher that executes actions if a target is outside a certain range.|
 |`TargetInSafezone`|A target watcher that executes actions if a target moves into a SafeZone|
 |`TargetNear`|A proximity watcher that executes actions if a target come within a certain range.|
-|`Timer`|A basic timer trigger that executes actions after a time limit has passed.|
+|`Timer`|A basic timer trigger that executes actions after the cooldown time limit has passed.|
 |`TurretTarget`|A turret target watcher that executes actions when a turret acquires a target.|
 |`Weather`|A trigger that will execute if the NPC is within one or more specified Weather Systems.|
 
