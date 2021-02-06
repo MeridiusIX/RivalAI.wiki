@@ -36,4 +36,11 @@
 * Troubleshooting & Debug
   * [Troubleshooting Tips](https://github.com/MeridiusIX/RivalAI/wiki/Troubleshooting-Tips)
   * [Debug Mode & Commands](https://github.com/MeridiusIX/RivalAI/wiki/Debug-Mode)
+* Mod Repositories
+  * [Modular Encounters Spawner](https://github.com/MeridiusIX/ModularEncountersSpawner)  
+  * [RivalAI](https://github.com/MeridiusIX/RivalAI)  
+  * [Reavers: Terror Of The Verse](https://github.com/MeridiusIX/Reavers-Terror-of-the-Verse)  
+  * [Marine Pirate Encounters](https://github.com/MeridiusIX/Marine-Pirate-Encounters)  
+  * [Air Traffic](https://github.com/MeridiusIX/Air-Traffic)  
+  * [Surface Occupation](https://github.com/MeridiusIX/Surface-Occupation)  
 * [Modular Encounters Spawner Wiki](https://github.com/MeridiusIX/ModularEncountersSpawner/wiki)
