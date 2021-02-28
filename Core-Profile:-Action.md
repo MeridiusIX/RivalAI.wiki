@@ -419,6 +419,22 @@ This section contains actions that affect the state of blocks on the NPC grid.
 |Allowed Values:|`Off`<br>`On`<br>`Toggle`|
 |Multiple Tag Allowed:|Yes|
 
+<!--BuildProjectedBlocks-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BuildProjectedBlocks|
+|:----|:----|
+|Tag Format:|`[BuildProjectedBlocks:Value]`|
+|Description:|This tag specifies if a number of blocks currently being projected from the NPC Grid should be built instantly. The projection must already be active at the time this Action is activated (enabling the projector and using this action in the same profile may not work since there is a minor delay when the projection is being created in game).|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--MaxProjectedBlocksToBuild -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MaxProjectedBlocksToBuild|
+|:----|:----|
+|Tag Format:|`[MaxProjectedBlocksToBuild:Value]`|
+|Description:|Specifies the maximum number of blocks that are built if `BuildProjectedBlocks` is `true`. If this value is not defined, or the value is set to `-1`, then all currently eligible blocks will be built on the projection.|
+|Allowed Values:|Any Integer higher than `-1`|
+|Multiple Tag Allowed:|No|
+
 ***
 
 # Communication
