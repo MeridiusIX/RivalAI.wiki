@@ -205,6 +205,38 @@ This section contains actions that relate to changes that can be made to the beh
 |Allowed Values:|`Primary`<br>`Secondary`<br>`Tertiary`|
 |Multiple Tag Allowed:|No|
 
+<!--StopAllRotation-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|StopAllRotation|
+|:----|:----|
+|Tag Format:|`[StopAllRotation:Value]`|
+|Description:|This tag will set all Gyroscope Overrides to `0` on the NPC. This is useful when paired with a `Compromised` trigger to stop any gyros that may be stuck rotating when a RivalAI Remote Control is disabled.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--StopAllThrust-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|StopAllThrust|
+|:----|:----|
+|Tag Format:|`[StopAllThrust:Value]`|
+|Description:|This tag will set all Thruster Overrides to `0` on the NPC. This is useful when paired with a `Compromised` trigger to stop any thrusters that may be stuck in override when a RivalAI Remote Control is disabled.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--RandomGyroRotation-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|RandomGyroRotation|
+|:----|:----|
+|Tag Format:|`[RandomGyroRotation:Value]`|
+|Description:|This tag will set a random Gyroscopic rotation and apply it to the NPC grid. This is useful when paired with a `Compromised` trigger.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--RandomThrustDirection-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|RandomThrustDirection|
+|:----|:----|
+|Tag Format:|`[RandomThrustDirection:Value]`|
+|Description:|This tag will set a random Thruster Override Strength and Direction, and apply it to the NPC grid. This is useful when paired with a `Compromised` trigger.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
 ***
 
 # <a>Blocks</a>
