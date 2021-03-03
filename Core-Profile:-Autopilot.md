@@ -326,6 +326,30 @@ This section contains tags that control how behaviors react to planetary terrain
 |Allowed Values:|`0` to `180`|
 |Multiple Tag Allowed:|No|
 
+<!--MaxVerticalSpeed-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|MaxVerticalSpeed|
+|:----|:----|
+|Tag Format:|`[MaxVerticalSpeed:Value]`|
+|Description:|This tag specifies the maximum speed that a ship is allow to move on the Y axis (up and down) while using the `FlyLevelWithGravity` tag.|
+|Allowed Values:|Any Number Greater or Equal to `0`|
+|Multiple Tag Allowed:|No|
+
+<!--UseSurfaceHoverThrustMode-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|UseSurfaceHoverThrustMode|
+|:----|:----|
+|Tag Format:|`[UseSurfaceHoverThrustMode:Value]`|
+|Description:|This tag specifies if a ship should try to maintain the `IdealPlanetAltitude` at all times, regardless of the actual target/waypoint altitude.|
+|Allowed Values:|`true`<br>`false`|
+|Multiple Tag Allowed:|No|
+
+<!--HoverPathStepDistance-->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|HoverPathStepDistance|
+|:----|:----|
+|Tag Format:|`[HoverPathStepDistance:Value]`|
+|Description:|This tag specifies the distance ahead of the ship that it will check the next terrain elevation at. It will also use this value multiplied by 4 when detecting whether or not it needs to ascend up a steep hill of cliff.|
+|Allowed Values:|Any Number Greater or Equal to `0`|
+|Multiple Tag Allowed:|No|
+
 # Rotation
 
 This section contains tags that control rotation of the NPC grid.  
