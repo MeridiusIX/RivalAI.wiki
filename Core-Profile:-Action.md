@@ -444,9 +444,9 @@ This section contains actions that affect the state of blocks on the NPC grid.
 |Multiple Tag Allowed:|Yes|
 
 <!--BlockTypeToggles-->
-|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BlockTypesToToggle|
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|BlockTypeToggles|
 |:----|:----|
-|Tag Format:|`[BlockTypesToToggle:Value]`|
+|Tag Format:|`[BlockTypeToggles:Value]`|
 |Description:|This tag specifies the toggle action that will be applied to a block type. This tag needs to be paired with a `BlockTypesToToggle` tag.|
 |Allowed Values:|`Off`<br>`On`<br>`Toggle`|
 |Multiple Tag Allowed:|Yes|
