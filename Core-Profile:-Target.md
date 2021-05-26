@@ -69,7 +69,7 @@ Here's an example of how a Target Profile Definition is setup:
 |:----|:----|
 |Tag Format:|`[BlockTargets:Value]`|
 |Description:|This tag allows you to specify one or more types of Block (if `Target` is set to Block) that will be targeted specifically.|
-|Allowed Values:|`All`<br>`Antennas`<br>`Beacons`<br>`Containers`<br>`Controllers`<br>`Guns`<br>`JumpDrives`<br>`Mechanical`<br>`Medical`<br>`NanoBots`<br>`Power`<br>`Production`<br>`Propulsion`<br>`RivalAi`<br>`Shields`<br>`Tools`<br>`Turrets`|
+|Allowed Values:|`All`<br>`Antennas`<br>`Beacons`<br>`Containers`<br>`Controllers`<br>`Guns`<br>`JumpDrives`<br>`Mechanical`<br>`Medical`<br>`NanoBots`<br>`Power`<br>`Production`<br>`RivalAi`<br>`Shields`<br>`Thrusters`<br>`Tools`<br>`Turrets`|
 |Multiple Tag Allowed:|Yes|
 
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|TimeUntilTargetAcquisition|
