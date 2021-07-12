@@ -14,3 +14,6 @@ Also, ensure that each of your prefabs that will use a behavior has the `<Behavi
 **Ensure That Profiles (Trigger, Action, Etc) Loaded**  
 Check the log file to see if your various profiles for RivalAI were detected at load time. There is a section in the log just before the game fully loads that shows all the profiles it has detected and loaded.
 ***
+**Check Your File Formats**  
+If you save one of your Definition Files (ie, SpawnGroup, Profile, or Other XML Based Document) with a File Extension other than `.sbc`, then the game will not load it.
+***
